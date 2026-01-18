@@ -10,7 +10,7 @@ import math
 from tqdm import tqdm
 import matplotlib.pyplot as plt
 
-TS_TOKEN = '20af39742f461b1edc79ff0aec09c8940265babe0c6733e7bf358078'
+TS_TOKEN = '1a526ca10231dd0abb0c06c85ba16ae277624cb47c3d34a8d06491b4'
 INDEX_CODE = '511260.SH'
 START_DATE = '20150101' # 训练数据开始
 END_DATE = '20240101' # 训练数据结束

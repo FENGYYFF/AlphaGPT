@@ -1,0 +1,32 @@
+# AlphaGPT A股量化交易系统 - 依赖配置
+# Python 3.10+ required (recommended: 3.11)
+#
+# 安装方式:
+#   pip install -r requirements-astock.txt
+
+# ===== 核心依赖 =====
+
+# 深度学习
+torch>=2.0.0
+
+# 数据处理
+pandas>=2.0.0
+numpy>=1.24.0
+
+# A股数据源
+tushare>=1.2.89
+
+# MongoDB缓存
+pymongo>=4.6.0
+
+# 日志
+loguru>=0.7.0
+
+# 进度条
+tqdm>=4.66.0
+
+# 可视化
+matplotlib>=3.7.0
+
+# 环境变量
+python-dotenv>=1.0.0
