@@ -1,15 +1,15 @@
 {
   "tokens": [
+    10,
+    10,
+    10,
     6,
-    7,
-    11,
-    5,
     4,
-    4,
-    4,
-    1
+    1,
+    0,
+    0
   ],
-  "formula": "SUB(MUL(SIGN(ADD(TREND,TREND)),TREND),RET5)",
-  "sortino": 1.4442806243896484,
-  "ticker": "300015"
+  "formula": "ABS(ABS(ABS(SUB(TREND,RET5))))",
+  "sortino": 1.689436674118042,
+  "ticker": "600519"
 }

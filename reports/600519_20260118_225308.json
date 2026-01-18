@@ -1,0 +1,27 @@
+{
+  "ticker": "600519",
+  "formula": "ABS(ABS(ABS(SUB(TREND,RET5))))",
+  "sortino": 1.689436674118042,
+  "stats": {
+    "total_return": -5.454684147479583,
+    "max_drawdown": 31.735101506509412,
+    "win_rate": 0.0,
+    "total_trades": 0,
+    "win_trades": 0,
+    "avg_pnl": NaN,
+    "volatility": 29.52014405916104,
+    "sharpe": -0.02135709197896976
+  },
+  "trades": [
+    {
+      "date": "20221228",
+      "action": "BUY",
+      "price": 1569.62,
+      "position": "1.0",
+      "pnl_pct": 0,
+      "entry_date": null,
+      "entry_price": null
+    }
+  ],
+  "generated_at": "2026-01-18T22:53:12.276438"
+}

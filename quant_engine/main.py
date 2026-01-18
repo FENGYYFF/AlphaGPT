@@ -2,15 +2,16 @@
 AlphaGPT A股量化因子挖掘 - 主程序入口
 
 用法:
-    python -m quant_engine.main --ticker 511260.SH
-    python -m quant_engine.main --ticker 000300.SH --iterations 200
+    python -m quant_engine.main --ticker 600519
+    python -m quant_engine.main --ticker 300015 --iterations 200
 """
 import argparse
-import matplotlib.pyplot as plt
+import numpy as np
 from loguru import logger
 
 from .miner import DeepQuantMiner
 from .config import config
+from .report import ReportGenerator
 
 
 def main():
@@ -21,8 +22,8 @@ def main():
                         help='训练迭代次数 (默认: 400)')
     parser.add_argument('--no-mongo', action='store_true',
                         help='禁用 MongoDB 缓存，使用文件缓存')
-    parser.add_argument('--output', type=str, default='best_formula.json',
-                        help='最佳公式输出路径')
+    parser.add_argument('--no-report', action='store_true',
+                        help='不生成 HTML 报告')
     
     args = parser.parse_args()
     
@@ -44,39 +45,49 @@ def main():
         miner.train(iterations=args.iterations)
         
         # 保存最佳公式
-        miner.save_best_formula(args.output)
+        miner.save_best_formula()
         
-        # 样本外评估
+        # 生成 HTML 报告
+        if not args.no_report and miner.best_formula_tokens:
+            logger.info("\n" + "="*60)
+            logger.info("📊 生成可视化报告...")
+            logger.info("="*60)
+            
+            # 获取因子值
+            factor = miner.execute_formula(miner.best_formula_tokens)
+            
+            if factor is not None:
+                # 生成报告
+                report_gen = ReportGenerator()
+                report_path = report_gen.generate(
+                    ticker=args.ticker,
+                    formula=miner.decode_formula(),
+                    prices_df=miner.loader.df,
+                    factor=factor.cpu().numpy(),
+                    target_ret=miner.target_ret.cpu().numpy(),
+                    train_split=miner.split_idx,
+                    sortino=miner.best_sortino,
+                    cost_rate=config.COST_RATE
+                )
+                
+                logger.success(f"🌐 打开报告: {report_path}")
+            else:
+                logger.warning("无法生成报告：因子执行失败")
+        
+        # 控制台摘要
         logger.info("\n" + "="*60)
-        logger.info("🔬 样本外评估 (Out-of-Sample)")
+        logger.info("📋 回测摘要")
         logger.info("="*60)
         
         report = miner.evaluate_oos()
         
         if 'error' not in report:
+            logger.info(f"最佳公式    : {miner.decode_formula()}")
+            logger.info(f"Sortino     : {miner.best_sortino:.2f}")
             logger.info(f"总收益率    : {report['total_return']}")
-            logger.info(f"年化收益率  : {report['annual_return']}")
-            logger.info(f"年化波动率  : {report['volatility']}")
-            logger.info(f"Sharpe 比率 : {report['sharpe_ratio']}")
             logger.info(f"最大回撤    : {report['max_drawdown']}")
-            logger.info(f"Calmar 比率 : {report['calmar_ratio']}")
+            logger.info(f"Sharpe 比率 : {report['sharpe_ratio']}")
             logger.info(f"胜率        : {report['win_rate']}")
-            logger.info(f"平均换手    : {report['avg_turnover']}")
-            
-            # 绘制净值曲线
-            if 'equity_curve' in report:
-                plt.style.use('bmh')
-                plt.figure(figsize=(12, 6))
-                plt.plot(report['equity_curve'], linewidth=1.5)
-                plt.title(f'策略净值曲线 - {args.ticker}')
-                plt.xlabel('交易日')
-                plt.ylabel('净值')
-                plt.grid(True)
-                plt.tight_layout()
-                
-                chart_path = 'strategy_performance.png'
-                plt.savefig(chart_path, dpi=150)
-                logger.info(f"📈 净值曲线已保存: {chart_path}")
         else:
             logger.warning(f"评估失败: {report['error']}")
             
