@@ -1,0 +1,1935 @@
+{
+  "ticker": "600765",
+  "formula": "ADD(ABS(MUL(ABS(SIGN(TREND)),TREND)),VOL_CHG)",
+  "sortino": 0.7182084321975708,
+  "stats": {
+    "total_return": -28.542364917575792,
+    "max_drawdown": 61.64061427116412,
+    "win_rate": 43.39622641509434,
+    "total_trades": 106,
+    "win_trades": 46,
+    "avg_pnl": "-0.12561809",
+    "volatility": 39.50154448926134,
+    "sharpe": -0.3012172038020366
+  },
+  "trades": [
+    {
+      "date": "20230110",
+      "action": "BUY",
+      "price": 28.84,
+      "position": "1.0",
+      "pnl_pct": 0,
+      "entry_date": null,
+      "entry_price": null
+    },
+    {
+      "date": "20230118",
+      "action": "SELL",
+      "price": 29.15,
+      "position": 0,
+      "pnl_pct": "1.074896",
+      "entry_date": "20230110",
+      "entry_price": 28.84
+    },
+    {
+      "date": "20230118",
+      "action": "SHORT",
+      "price": 29.15,
+      "position": "-1.0",
+      "pnl_pct": 0,
+      "entry_date": null,
+      "entry_price": null
+    },
+    {
+      "date": "20230119",
+      "action": "COVER",
+      "price": 29.86,
+      "position": 0,
+      "pnl_pct": "-2.4356775",
+      "entry_date": "20230118",
+      "entry_price": 29.15
+    },
+    {
+      "date": "20230119",
+      "action": "BUY",
+      "price": 29.86,
+      "position": "1.0",
+      "pnl_pct": 0,
+      "entry_date": null,
+      "entry_price": null
+    },
+    {
+      "date": "20230120",
+      "action": "SELL",
+      "price": 29.81,
+      "position": 0,
+      "pnl_pct": "-0.1674481",
+      "entry_date": "20230119",
+      "entry_price": 29.86
+    },
+    {
+      "date": "20230120",
+      "action": "SHORT",
+      "price": 29.81,
+      "position": "-1.0",
+      "pnl_pct": 0,
+      "entry_date": null,
+      "entry_price": null
+    },
+    {
+      "date": "20230130",
+      "action": "COVER",
+      "price": 31.11,
+      "position": 0,
+      "pnl_pct": "-4.3609524",
+      "entry_date": "20230120",
+      "entry_price": 29.81
+    },
+    {
+      "date": "20230130",
+      "action": "BUY",
+      "price": 31.11,
+      "position": "1.0",
+      "pnl_pct": 0,
+      "entry_date": null,
+      "entry_price": null
+    },
+    {
+      "date": "20230203",
+      "action": "SELL",
+      "price": 31.03,
+      "position": 0,
+      "pnl_pct": "-0.25715205",
+      "entry_date": "20230130",
+      "entry_price": 31.11
+    },
+    {
+      "date": "20230203",
+      "action": "SHORT",
+      "price": 31.03,
+      "position": "-1.0",
+      "pnl_pct": 0,
+      "entry_date": null,
+      "entry_price": null
+    },
+    {
+      "date": "20230207",
+      "action": "COVER",
+      "price": 30.52,
+      "position": 0,
+      "pnl_pct": "1.6435707",
+      "entry_date": "20230203",
+      "entry_price": 31.03
+    },
+    {
+      "date": "20230207",
+      "action": "BUY",
+      "price": 30.52,
+      "position": "1.0",
+      "pnl_pct": 0,
+      "entry_date": null,
+      "entry_price": null
+    },
+    {
+      "date": "20230208",
+      "action": "SELL",
+      "price": 30.11,
+      "position": 0,
+      "pnl_pct": "-1.3433814",
+      "entry_date": "20230207",
+      "entry_price": 30.52
+    },
+    {
+      "date": "20230208",
+      "action": "SHORT",
+      "price": 30.11,
+      "position": "-1.0",
+      "pnl_pct": 0,
+      "entry_date": null,
+      "entry_price": null
+    },
+    {
+      "date": "20230210",
+      "action": "COVER",
+      "price": 29.11,
+      "position": 0,
+      "pnl_pct": "3.321156",
+      "entry_date": "20230208",
+      "entry_price": 30.11
+    },
+    {
+      "date": "20230210",
+      "action": "BUY",
+      "price": 29.11,
+      "position": "1.0",
+      "pnl_pct": 0,
+      "entry_date": null,
+      "entry_price": null
+    },
+    {
+      "date": "20230228",
+      "action": "SELL",
+      "price": 28.93,
+      "position": 0,
+      "pnl_pct": "-0.61834425",
+      "entry_date": "20230210",
+      "entry_price": 29.11
+    },
+    {
+      "date": "20230228",
+      "action": "SHORT",
+      "price": 28.93,
+      "position": "-1.0",
+      "pnl_pct": 0,
+      "entry_date": null,
+      "entry_price": null
+    },
+    {
+      "date": "20230303",
+      "action": "COVER",
+      "price": 28.81,
+      "position": 0,
+      "pnl_pct": "0.41479433",
+      "entry_date": "20230228",
+      "entry_price": 28.93
+    },
+    {
+      "date": "20230303",
+      "action": "BUY",
+      "price": 28.81,
+      "position": "1.0",
+      "pnl_pct": 0,
+      "entry_date": null,
+      "entry_price": null
+    },
+    {
+      "date": "20230307",
+      "action": "SELL",
+      "price": 28.27,
+      "position": 0,
+      "pnl_pct": "-1.8743492",
+      "entry_date": "20230303",
+      "entry_price": 28.81
+    },
+    {
+      "date": "20230307",
+      "action": "SHORT",
+      "price": 28.27,
+      "position": "-1.0",
+      "pnl_pct": 0,
+      "entry_date": null,
+      "entry_price": null
+    },
+    {
+      "date": "20230313",
+      "action": "COVER",
+      "price": 26.82,
+      "position": 0,
+      "pnl_pct": "5.1291122",
+      "entry_date": "20230307",
+      "entry_price": 28.27
+    },
+    {
+      "date": "20230313",
+      "action": "BUY",
+      "price": 26.82,
+      "position": "1.0",
+      "pnl_pct": 0,
+      "entry_date": null,
+      "entry_price": null
+    },
+    {
+      "date": "20230418",
+      "action": "SELL",
+      "price": 24.05,
+      "position": 0,
+      "pnl_pct": "-10.328114",
+      "entry_date": "20230313",
+      "entry_price": 26.82
+    },
+    {
+      "date": "20230418",
+      "action": "SHORT",
+      "price": 24.05,
+      "position": "-1.0",
+      "pnl_pct": 0,
+      "entry_date": null,
+      "entry_price": null
+    },
+    {
+      "date": "20230420",
+      "action": "COVER",
+      "price": 23.34,
+      "position": 0,
+      "pnl_pct": "2.952183",
+      "entry_date": "20230418",
+      "entry_price": 24.05
+    },
+    {
+      "date": "20230420",
+      "action": "BUY",
+      "price": 23.34,
+      "position": "1.0",
+      "pnl_pct": 0,
+      "entry_date": null,
+      "entry_price": null
+    },
+    {
+      "date": "20230510",
+      "action": "SELL",
+      "price": 24.88,
+      "position": 0,
+      "pnl_pct": "6.598115",
+      "entry_date": "20230420",
+      "entry_price": 23.34
+    },
+    {
+      "date": "20230510",
+      "action": "SHORT",
+      "price": 24.88,
+      "position": "-1.0",
+      "pnl_pct": 0,
+      "entry_date": null,
+      "entry_price": null
+    },
+    {
+      "date": "20230517",
+      "action": "COVER",
+      "price": 26.57,
+      "position": 0,
+      "pnl_pct": "-6.792604",
+      "entry_date": "20230510",
+      "entry_price": 24.88
+    },
+    {
+      "date": "20230517",
+      "action": "BUY",
+      "price": 26.57,
+      "position": "1.0",
+      "pnl_pct": 0,
+      "entry_date": null,
+      "entry_price": null
+    },
+    {
+      "date": "20230522",
+      "action": "SELL",
+      "price": 26.58,
+      "position": 0,
+      "pnl_pct": "0.037636433",
+      "entry_date": "20230517",
+      "entry_price": 26.57
+    },
+    {
+      "date": "20230522",
+      "action": "SHORT",
+      "price": 26.58,
+      "position": "-1.0",
+      "pnl_pct": 0,
+      "entry_date": null,
+      "entry_price": null
+    },
+    {
+      "date": "20230531",
+      "action": "COVER",
+      "price": 26.05,
+      "position": 0,
+      "pnl_pct": "1.9939804",
+      "entry_date": "20230522",
+      "entry_price": 26.58
+    },
+    {
+      "date": "20230531",
+      "action": "BUY",
+      "price": 26.05,
+      "position": "1.0",
+      "pnl_pct": 0,
+      "entry_date": null,
+      "entry_price": null
+    },
+    {
+      "date": "20230601",
+      "action": "SELL",
+      "price": 25.62,
+      "position": 0,
+      "pnl_pct": "-1.6506718",
+      "entry_date": "20230531",
+      "entry_price": 26.05
+    },
+    {
+      "date": "20230601",
+      "action": "SHORT",
+      "price": 25.62,
+      "position": "-1.0",
+      "pnl_pct": 0,
+      "entry_date": null,
+      "entry_price": null
+    },
+    {
+      "date": "20230605",
+      "action": "COVER",
+      "price": 24.34,
+      "position": 0,
+      "pnl_pct": "4.9960966",
+      "entry_date": "20230601",
+      "entry_price": 25.62
+    },
+    {
+      "date": "20230605",
+      "action": "BUY",
+      "price": 24.34,
+      "position": "1.0",
+      "pnl_pct": 0,
+      "entry_date": null,
+      "entry_price": null
+    },
+    {
+      "date": "20230608",
+      "action": "SELL",
+      "price": 23.37,
+      "position": 0,
+      "pnl_pct": "-3.9852095",
+      "entry_date": "20230605",
+      "entry_price": 24.34
+    },
+    {
+      "date": "20230608",
+      "action": "SHORT",
+      "price": 23.37,
+      "position": "-1.0",
+      "pnl_pct": 0,
+      "entry_date": null,
+      "entry_price": null
+    },
+    {
+      "date": "20230609",
+      "action": "COVER",
+      "price": 23.95,
+      "position": 0,
+      "pnl_pct": "-2.4818144",
+      "entry_date": "20230608",
+      "entry_price": 23.37
+    },
+    {
+      "date": "20230609",
+      "action": "BUY",
+      "price": 23.95,
+      "position": "1.0",
+      "pnl_pct": 0,
+      "entry_date": null,
+      "entry_price": null
+    },
+    {
+      "date": "20230613",
+      "action": "SELL",
+      "price": 23.54,
+      "position": 0,
+      "pnl_pct": "-1.7118998",
+      "entry_date": "20230609",
+      "entry_price": 23.95
+    },
+    {
+      "date": "20230613",
+      "action": "SHORT",
+      "price": 23.54,
+      "position": "-1.0",
+      "pnl_pct": 0,
+      "entry_date": null,
+      "entry_price": null
+    },
+    {
+      "date": "20230615",
+      "action": "COVER",
+      "price": 24.12,
+      "position": 0,
+      "pnl_pct": "-2.4638913",
+      "entry_date": "20230613",
+      "entry_price": 23.54
+    },
+    {
+      "date": "20230615",
+      "action": "BUY",
+      "price": 24.12,
+      "position": "1.0",
+      "pnl_pct": 0,
+      "entry_date": null,
+      "entry_price": null
+    },
+    {
+      "date": "20230619",
+      "action": "SELL",
+      "price": 24.25,
+      "position": 0,
+      "pnl_pct": "0.5389718",
+      "entry_date": "20230615",
+      "entry_price": 24.12
+    },
+    {
+      "date": "20230619",
+      "action": "SHORT",
+      "price": 24.25,
+      "position": "-1.0",
+      "pnl_pct": 0,
+      "entry_date": null,
+      "entry_price": null
+    },
+    {
+      "date": "20230620",
+      "action": "COVER",
+      "price": 25.51,
+      "position": 0,
+      "pnl_pct": "-5.195876",
+      "entry_date": "20230619",
+      "entry_price": 24.25
+    },
+    {
+      "date": "20230620",
+      "action": "BUY",
+      "price": 25.51,
+      "position": "1.0",
+      "pnl_pct": 0,
+      "entry_date": null,
+      "entry_price": null
+    },
+    {
+      "date": "20230626",
+      "action": "SELL",
+      "price": 24.84,
+      "position": 0,
+      "pnl_pct": "-2.626421",
+      "entry_date": "20230620",
+      "entry_price": 25.51
+    },
+    {
+      "date": "20230626",
+      "action": "SHORT",
+      "price": 24.84,
+      "position": "-1.0",
+      "pnl_pct": 0,
+      "entry_date": null,
+      "entry_price": null
+    },
+    {
+      "date": "20230628",
+      "action": "COVER",
+      "price": 25.18,
+      "position": 0,
+      "pnl_pct": "-1.36876",
+      "entry_date": "20230626",
+      "entry_price": 24.84
+    },
+    {
+      "date": "20230628",
+      "action": "BUY",
+      "price": 25.18,
+      "position": "1.0",
+      "pnl_pct": 0,
+      "entry_date": null,
+      "entry_price": null
+    },
+    {
+      "date": "20230707",
+      "action": "SELL",
+      "price": 25.35,
+      "position": 0,
+      "pnl_pct": "0.675139",
+      "entry_date": "20230628",
+      "entry_price": 25.18
+    },
+    {
+      "date": "20230707",
+      "action": "SHORT",
+      "price": 25.35,
+      "position": "-1.0",
+      "pnl_pct": 0,
+      "entry_date": null,
+      "entry_price": null
+    },
+    {
+      "date": "20230718",
+      "action": "COVER",
+      "price": 26.3,
+      "position": 0,
+      "pnl_pct": "-3.7475343",
+      "entry_date": "20230707",
+      "entry_price": 25.35
+    },
+    {
+      "date": "20230718",
+      "action": "BUY",
+      "price": 26.3,
+      "position": "1.0",
+      "pnl_pct": 0,
+      "entry_date": null,
+      "entry_price": null
+    },
+    {
+      "date": "20230719",
+      "action": "SELL",
+      "price": 26.1,
+      "position": 0,
+      "pnl_pct": "-0.76045626",
+      "entry_date": "20230718",
+      "entry_price": 26.3
+    },
+    {
+      "date": "20230719",
+      "action": "SHORT",
+      "price": 26.1,
+      "position": "-1.0",
+      "pnl_pct": 0,
+      "entry_date": null,
+      "entry_price": null
+    },
+    {
+      "date": "20230725",
+      "action": "COVER",
+      "price": 25.64,
+      "position": 0,
+      "pnl_pct": "1.7624521",
+      "entry_date": "20230719",
+      "entry_price": 26.1
+    },
+    {
+      "date": "20230725",
+      "action": "BUY",
+      "price": 25.64,
+      "position": "1.0",
+      "pnl_pct": 0,
+      "entry_date": null,
+      "entry_price": null
+    },
+    {
+      "date": "20230803",
+      "action": "SELL",
+      "price": 25.07,
+      "position": 0,
+      "pnl_pct": "-2.223089",
+      "entry_date": "20230725",
+      "entry_price": 25.64
+    },
+    {
+      "date": "20230803",
+      "action": "SHORT",
+      "price": 25.07,
+      "position": "-1.0",
+      "pnl_pct": 0,
+      "entry_date": null,
+      "entry_price": null
+    },
+    {
+      "date": "20230808",
+      "action": "COVER",
+      "price": 24.39,
+      "position": 0,
+      "pnl_pct": "2.7124052",
+      "entry_date": "20230803",
+      "entry_price": 25.07
+    },
+    {
+      "date": "20230808",
+      "action": "BUY",
+      "price": 24.39,
+      "position": "1.0",
+      "pnl_pct": 0,
+      "entry_date": null,
+      "entry_price": null
+    },
+    {
+      "date": "20230810",
+      "action": "SELL",
+      "price": 24.46,
+      "position": 0,
+      "pnl_pct": "0.28700286",
+      "entry_date": "20230808",
+      "entry_price": 24.39
+    },
+    {
+      "date": "20230810",
+      "action": "SHORT",
+      "price": 24.46,
+      "position": "-1.0",
+      "pnl_pct": 0,
+      "entry_date": null,
+      "entry_price": null
+    },
+    {
+      "date": "20230814",
+      "action": "COVER",
+      "price": 24.73,
+      "position": 0,
+      "pnl_pct": "-1.103843",
+      "entry_date": "20230810",
+      "entry_price": 24.46
+    },
+    {
+      "date": "20230814",
+      "action": "BUY",
+      "price": 24.73,
+      "position": "1.0",
+      "pnl_pct": 0,
+      "entry_date": null,
+      "entry_price": null
+    },
+    {
+      "date": "20230815",
+      "action": "SELL",
+      "price": 24.6,
+      "position": 0,
+      "pnl_pct": "-0.5256773",
+      "entry_date": "20230814",
+      "entry_price": 24.73
+    },
+    {
+      "date": "20230815",
+      "action": "SHORT",
+      "price": 24.6,
+      "position": "-1.0",
+      "pnl_pct": 0,
+      "entry_date": null,
+      "entry_price": null
+    },
+    {
+      "date": "20230816",
+      "action": "COVER",
+      "price": 24.01,
+      "position": 0,
+      "pnl_pct": "2.3983738",
+      "entry_date": "20230815",
+      "entry_price": 24.6
+    },
+    {
+      "date": "20230816",
+      "action": "BUY",
+      "price": 24.01,
+      "position": "1.0",
+      "pnl_pct": 0,
+      "entry_date": null,
+      "entry_price": null
+    },
+    {
+      "date": "20230823",
+      "action": "SELL",
+      "price": 24.36,
+      "position": 0,
+      "pnl_pct": "1.4577259",
+      "entry_date": "20230816",
+      "entry_price": 24.01
+    },
+    {
+      "date": "20230823",
+      "action": "SHORT",
+      "price": 24.36,
+      "position": "-1.0",
+      "pnl_pct": 0,
+      "entry_date": null,
+      "entry_price": null
+    },
+    {
+      "date": "20230828",
+      "action": "COVER",
+      "price": 24.9,
+      "position": 0,
+      "pnl_pct": "-2.2167487",
+      "entry_date": "20230823",
+      "entry_price": 24.36
+    },
+    {
+      "date": "20230828",
+      "action": "BUY",
+      "price": 24.9,
+      "position": "1.0",
+      "pnl_pct": 0,
+      "entry_date": null,
+      "entry_price": null
+    },
+    {
+      "date": "20230914",
+      "action": "SELL",
+      "price": 25.36,
+      "position": 0,
+      "pnl_pct": "1.8473896",
+      "entry_date": "20230828",
+      "entry_price": 24.9
+    },
+    {
+      "date": "20230914",
+      "action": "SHORT",
+      "price": 25.36,
+      "position": "-1.0",
+      "pnl_pct": 0,
+      "entry_date": null,
+      "entry_price": null
+    },
+    {
+      "date": "20230922",
+      "action": "COVER",
+      "price": 24.84,
+      "position": 0,
+      "pnl_pct": "2.0504732",
+      "entry_date": "20230914",
+      "entry_price": 25.36
+    },
+    {
+      "date": "20230922",
+      "action": "BUY",
+      "price": 24.84,
+      "position": "1.0",
+      "pnl_pct": 0,
+      "entry_date": null,
+      "entry_price": null
+    },
+    {
+      "date": "20230928",
+      "action": "SELL",
+      "price": 24.31,
+      "position": 0,
+      "pnl_pct": "-2.1336553",
+      "entry_date": "20230922",
+      "entry_price": 24.84
+    },
+    {
+      "date": "20230928",
+      "action": "SHORT",
+      "price": 24.31,
+      "position": "-1.0",
+      "pnl_pct": 0,
+      "entry_date": null,
+      "entry_price": null
+    },
+    {
+      "date": "20231009",
+      "action": "COVER",
+      "price": 24.16,
+      "position": 0,
+      "pnl_pct": "0.61703",
+      "entry_date": "20230928",
+      "entry_price": 24.31
+    },
+    {
+      "date": "20231009",
+      "action": "BUY",
+      "price": 24.16,
+      "position": "1.0",
+      "pnl_pct": 0,
+      "entry_date": null,
+      "entry_price": null
+    },
+    {
+      "date": "20231103",
+      "action": "SELL",
+      "price": 20.68,
+      "position": 0,
+      "pnl_pct": "-14.403974",
+      "entry_date": "20231009",
+      "entry_price": 24.16
+    },
+    {
+      "date": "20231103",
+      "action": "SHORT",
+      "price": 20.68,
+      "position": "-1.0",
+      "pnl_pct": 0,
+      "entry_date": null,
+      "entry_price": null
+    },
+    {
+      "date": "20231106",
+      "action": "COVER",
+      "price": 21.0,
+      "position": 0,
+      "pnl_pct": "-1.5473888",
+      "entry_date": "20231103",
+      "entry_price": 20.68
+    },
+    {
+      "date": "20231106",
+      "action": "BUY",
+      "price": 21.0,
+      "position": "1.0",
+      "pnl_pct": 0,
+      "entry_date": null,
+      "entry_price": null
+    },
+    {
+      "date": "20231108",
+      "action": "SELL",
+      "price": 20.83,
+      "position": 0,
+      "pnl_pct": "-0.8095238",
+      "entry_date": "20231106",
+      "entry_price": 21.0
+    },
+    {
+      "date": "20231108",
+      "action": "SHORT",
+      "price": 20.83,
+      "position": "-1.0",
+      "pnl_pct": 0,
+      "entry_date": null,
+      "entry_price": null
+    },
+    {
+      "date": "20231109",
+      "action": "COVER",
+      "price": 20.88,
+      "position": 0,
+      "pnl_pct": "-0.24003841",
+      "entry_date": "20231108",
+      "entry_price": 20.83
+    },
+    {
+      "date": "20231109",
+      "action": "BUY",
+      "price": 20.88,
+      "position": "1.0",
+      "pnl_pct": 0,
+      "entry_date": null,
+      "entry_price": null
+    },
+    {
+      "date": "20231116",
+      "action": "SELL",
+      "price": 21.6,
+      "position": 0,
+      "pnl_pct": "3.4482758",
+      "entry_date": "20231109",
+      "entry_price": 20.88
+    },
+    {
+      "date": "20231116",
+      "action": "SHORT",
+      "price": 21.6,
+      "position": "-1.0",
+      "pnl_pct": 0,
+      "entry_date": null,
+      "entry_price": null
+    },
+    {
+      "date": "20231120",
+      "action": "COVER",
+      "price": 22.01,
+      "position": 0,
+      "pnl_pct": "-1.8981481",
+      "entry_date": "20231116",
+      "entry_price": 21.6
+    },
+    {
+      "date": "20231120",
+      "action": "BUY",
+      "price": 22.01,
+      "position": "1.0",
+      "pnl_pct": 0,
+      "entry_date": null,
+      "entry_price": null
+    },
+    {
+      "date": "20231121",
+      "action": "SELL",
+      "price": 21.74,
+      "position": 0,
+      "pnl_pct": "-1.2267151",
+      "entry_date": "20231120",
+      "entry_price": 22.01
+    },
+    {
+      "date": "20231121",
+      "action": "SHORT",
+      "price": 21.74,
+      "position": "-1.0",
+      "pnl_pct": 0,
+      "entry_date": null,
+      "entry_price": null
+    },
+    {
+      "date": "20231201",
+      "action": "COVER",
+      "price": 20.93,
+      "position": 0,
+      "pnl_pct": "3.725851",
+      "entry_date": "20231121",
+      "entry_price": 21.74
+    },
+    {
+      "date": "20231201",
+      "action": "BUY",
+      "price": 20.93,
+      "position": "1.0",
+      "pnl_pct": 0,
+      "entry_date": null,
+      "entry_price": null
+    },
+    {
+      "date": "20231204",
+      "action": "SELL",
+      "price": 21.17,
+      "position": 0,
+      "pnl_pct": "1.1466794",
+      "entry_date": "20231201",
+      "entry_price": 20.93
+    },
+    {
+      "date": "20231204",
+      "action": "SHORT",
+      "price": 21.17,
+      "position": "-1.0",
+      "pnl_pct": 0,
+      "entry_date": null,
+      "entry_price": null
+    },
+    {
+      "date": "20231205",
+      "action": "COVER",
+      "price": 20.88,
+      "position": 0,
+      "pnl_pct": "1.369863",
+      "entry_date": "20231204",
+      "entry_price": 21.17
+    },
+    {
+      "date": "20231205",
+      "action": "BUY",
+      "price": 20.88,
+      "position": "1.0",
+      "pnl_pct": 0,
+      "entry_date": null,
+      "entry_price": null
+    },
+    {
+      "date": "20240304",
+      "action": "SELL",
+      "price": 15.99,
+      "position": 0,
+      "pnl_pct": "-23.41954",
+      "entry_date": "20231205",
+      "entry_price": 20.88
+    },
+    {
+      "date": "20240304",
+      "action": "SHORT",
+      "price": 15.99,
+      "position": "-1.0",
+      "pnl_pct": 0,
+      "entry_date": null,
+      "entry_price": null
+    },
+    {
+      "date": "20240305",
+      "action": "COVER",
+      "price": 16.09,
+      "position": 0,
+      "pnl_pct": "-0.6253909",
+      "entry_date": "20240304",
+      "entry_price": 15.99
+    },
+    {
+      "date": "20240305",
+      "action": "BUY",
+      "price": 16.09,
+      "position": "1.0",
+      "pnl_pct": 0,
+      "entry_date": null,
+      "entry_price": null
+    },
+    {
+      "date": "20240307",
+      "action": "SELL",
+      "price": 15.69,
+      "position": 0,
+      "pnl_pct": "-2.4860163",
+      "entry_date": "20240305",
+      "entry_price": 16.09
+    },
+    {
+      "date": "20240307",
+      "action": "SHORT",
+      "price": 15.69,
+      "position": "-1.0",
+      "pnl_pct": 0,
+      "entry_date": null,
+      "entry_price": null
+    },
+    {
+      "date": "20240308",
+      "action": "COVER",
+      "price": 15.94,
+      "position": 0,
+      "pnl_pct": "-1.5933716",
+      "entry_date": "20240307",
+      "entry_price": 15.69
+    },
+    {
+      "date": "20240308",
+      "action": "BUY",
+      "price": 15.94,
+      "position": "1.0",
+      "pnl_pct": 0,
+      "entry_date": null,
+      "entry_price": null
+    },
+    {
+      "date": "20240311",
+      "action": "SELL",
+      "price": 16.16,
+      "position": 0,
+      "pnl_pct": "1.3801756",
+      "entry_date": "20240308",
+      "entry_price": 15.94
+    },
+    {
+      "date": "20240311",
+      "action": "SHORT",
+      "price": 16.16,
+      "position": "-1.0",
+      "pnl_pct": 0,
+      "entry_date": null,
+      "entry_price": null
+    },
+    {
+      "date": "20240312",
+      "action": "COVER",
+      "price": 16.47,
+      "position": 0,
+      "pnl_pct": "-1.9183168",
+      "entry_date": "20240311",
+      "entry_price": 16.16
+    },
+    {
+      "date": "20240312",
+      "action": "BUY",
+      "price": 16.47,
+      "position": "1.0",
+      "pnl_pct": 0,
+      "entry_date": null,
+      "entry_price": null
+    },
+    {
+      "date": "20240314",
+      "action": "SELL",
+      "price": 16.02,
+      "position": 0,
+      "pnl_pct": "-2.7322404",
+      "entry_date": "20240312",
+      "entry_price": 16.47
+    },
+    {
+      "date": "20240314",
+      "action": "SHORT",
+      "price": 16.02,
+      "position": "-1.0",
+      "pnl_pct": 0,
+      "entry_date": null,
+      "entry_price": null
+    },
+    {
+      "date": "20240315",
+      "action": "COVER",
+      "price": 16.25,
+      "position": 0,
+      "pnl_pct": "-1.4357054",
+      "entry_date": "20240314",
+      "entry_price": 16.02
+    },
+    {
+      "date": "20240315",
+      "action": "BUY",
+      "price": 16.25,
+      "position": "1.0",
+      "pnl_pct": 0,
+      "entry_date": null,
+      "entry_price": null
+    },
+    {
+      "date": "20240326",
+      "action": "SELL",
+      "price": 15.03,
+      "position": 0,
+      "pnl_pct": "-7.5076923",
+      "entry_date": "20240315",
+      "entry_price": 16.25
+    },
+    {
+      "date": "20240326",
+      "action": "SHORT",
+      "price": 15.03,
+      "position": "-1.0",
+      "pnl_pct": 0,
+      "entry_date": null,
+      "entry_price": null
+    },
+    {
+      "date": "20240327",
+      "action": "COVER",
+      "price": 14.46,
+      "position": 0,
+      "pnl_pct": "3.7924151",
+      "entry_date": "20240326",
+      "entry_price": 15.03
+    },
+    {
+      "date": "20240327",
+      "action": "BUY",
+      "price": 14.46,
+      "position": "1.0",
+      "pnl_pct": 0,
+      "entry_date": null,
+      "entry_price": null
+    },
+    {
+      "date": "20240329",
+      "action": "SELL",
+      "price": 15.05,
+      "position": 0,
+      "pnl_pct": "4.0802217",
+      "entry_date": "20240327",
+      "entry_price": 14.46
+    },
+    {
+      "date": "20240329",
+      "action": "SHORT",
+      "price": 15.05,
+      "position": "-1.0",
+      "pnl_pct": 0,
+      "entry_date": null,
+      "entry_price": null
+    },
+    {
+      "date": "20240401",
+      "action": "COVER",
+      "price": 15.2,
+      "position": 0,
+      "pnl_pct": "-0.99667776",
+      "entry_date": "20240329",
+      "entry_price": 15.05
+    },
+    {
+      "date": "20240401",
+      "action": "BUY",
+      "price": 15.2,
+      "position": "1.0",
+      "pnl_pct": 0,
+      "entry_date": null,
+      "entry_price": null
+    },
+    {
+      "date": "20240402",
+      "action": "SELL",
+      "price": 15.01,
+      "position": 0,
+      "pnl_pct": "-1.25",
+      "entry_date": "20240401",
+      "entry_price": 15.2
+    },
+    {
+      "date": "20240402",
+      "action": "SHORT",
+      "price": 15.01,
+      "position": "-1.0",
+      "pnl_pct": 0,
+      "entry_date": null,
+      "entry_price": null
+    },
+    {
+      "date": "20240403",
+      "action": "COVER",
+      "price": 14.53,
+      "position": 0,
+      "pnl_pct": "3.197868",
+      "entry_date": "20240402",
+      "entry_price": 15.01
+    },
+    {
+      "date": "20240403",
+      "action": "BUY",
+      "price": 14.53,
+      "position": "1.0",
+      "pnl_pct": 0,
+      "entry_date": null,
+      "entry_price": null
+    },
+    {
+      "date": "20240522",
+      "action": "SELL",
+      "price": 18.76,
+      "position": 0,
+      "pnl_pct": "29.11218",
+      "entry_date": "20240403",
+      "entry_price": 14.53
+    },
+    {
+      "date": "20240522",
+      "action": "SHORT",
+      "price": 18.76,
+      "position": "-1.0",
+      "pnl_pct": 0,
+      "entry_date": null,
+      "entry_price": null
+    },
+    {
+      "date": "20240523",
+      "action": "COVER",
+      "price": 18.74,
+      "position": 0,
+      "pnl_pct": "0.106609814",
+      "entry_date": "20240522",
+      "entry_price": 18.76
+    },
+    {
+      "date": "20240523",
+      "action": "BUY",
+      "price": 18.74,
+      "position": "1.0",
+      "pnl_pct": 0,
+      "entry_date": null,
+      "entry_price": null
+    },
+    {
+      "date": "20240528",
+      "action": "SELL",
+      "price": 18.02,
+      "position": 0,
+      "pnl_pct": "-3.8420491",
+      "entry_date": "20240523",
+      "entry_price": 18.74
+    },
+    {
+      "date": "20240528",
+      "action": "SHORT",
+      "price": 18.02,
+      "position": "-1.0",
+      "pnl_pct": 0,
+      "entry_date": null,
+      "entry_price": null
+    },
+    {
+      "date": "20240530",
+      "action": "COVER",
+      "price": 18.46,
+      "position": 0,
+      "pnl_pct": "-2.4417315",
+      "entry_date": "20240528",
+      "entry_price": 18.02
+    },
+    {
+      "date": "20240530",
+      "action": "BUY",
+      "price": 18.46,
+      "position": "1.0",
+      "pnl_pct": 0,
+      "entry_date": null,
+      "entry_price": null
+    },
+    {
+      "date": "20240603",
+      "action": "SELL",
+      "price": 18.37,
+      "position": 0,
+      "pnl_pct": "-0.4875406",
+      "entry_date": "20240530",
+      "entry_price": 18.46
+    },
+    {
+      "date": "20240603",
+      "action": "SHORT",
+      "price": 18.37,
+      "position": "-1.0",
+      "pnl_pct": 0,
+      "entry_date": null,
+      "entry_price": null
+    },
+    {
+      "date": "20240604",
+      "action": "COVER",
+      "price": 19.37,
+      "position": 0,
+      "pnl_pct": "-5.4436584",
+      "entry_date": "20240603",
+      "entry_price": 18.37
+    },
+    {
+      "date": "20240604",
+      "action": "BUY",
+      "price": 19.37,
+      "position": "1.0",
+      "pnl_pct": 0,
+      "entry_date": null,
+      "entry_price": null
+    },
+    {
+      "date": "20240621",
+      "action": "SELL",
+      "price": 19.56,
+      "position": 0,
+      "pnl_pct": "0.98089826",
+      "entry_date": "20240604",
+      "entry_price": 19.37
+    },
+    {
+      "date": "20240621",
+      "action": "SHORT",
+      "price": 19.56,
+      "position": "-1.0",
+      "pnl_pct": 0,
+      "entry_date": null,
+      "entry_price": null
+    },
+    {
+      "date": "20240625",
+      "action": "COVER",
+      "price": 18.84,
+      "position": 0,
+      "pnl_pct": "3.6809816",
+      "entry_date": "20240621",
+      "entry_price": 19.56
+    },
+    {
+      "date": "20240625",
+      "action": "BUY",
+      "price": 18.84,
+      "position": "1.0",
+      "pnl_pct": 0,
+      "entry_date": null,
+      "entry_price": null
+    },
+    {
+      "date": "20240626",
+      "action": "SELL",
+      "price": 19.25,
+      "position": 0,
+      "pnl_pct": "2.1762207",
+      "entry_date": "20240625",
+      "entry_price": 18.84
+    },
+    {
+      "date": "20240626",
+      "action": "SHORT",
+      "price": 19.25,
+      "position": "-1.0",
+      "pnl_pct": 0,
+      "entry_date": null,
+      "entry_price": null
+    },
+    {
+      "date": "20240628",
+      "action": "COVER",
+      "price": 20.25,
+      "position": 0,
+      "pnl_pct": "-5.194805",
+      "entry_date": "20240626",
+      "entry_price": 19.25
+    },
+    {
+      "date": "20240628",
+      "action": "BUY",
+      "price": 20.25,
+      "position": "1.0",
+      "pnl_pct": 0,
+      "entry_date": null,
+      "entry_price": null
+    },
+    {
+      "date": "20240704",
+      "action": "SELL",
+      "price": 18.75,
+      "position": 0,
+      "pnl_pct": "-7.4074073",
+      "entry_date": "20240628",
+      "entry_price": 20.25
+    },
+    {
+      "date": "20240704",
+      "action": "SHORT",
+      "price": 18.75,
+      "position": "-1.0",
+      "pnl_pct": 0,
+      "entry_date": null,
+      "entry_price": null
+    },
+    {
+      "date": "20240708",
+      "action": "COVER",
+      "price": 17.87,
+      "position": 0,
+      "pnl_pct": "4.6933336",
+      "entry_date": "20240704",
+      "entry_price": 18.75
+    },
+    {
+      "date": "20240708",
+      "action": "BUY",
+      "price": 17.87,
+      "position": "1.0",
+      "pnl_pct": 0,
+      "entry_date": null,
+      "entry_price": null
+    },
+    {
+      "date": "20240712",
+      "action": "SELL",
+      "price": 18.08,
+      "position": 0,
+      "pnl_pct": "1.1751539",
+      "entry_date": "20240708",
+      "entry_price": 17.87
+    },
+    {
+      "date": "20240712",
+      "action": "SHORT",
+      "price": 18.08,
+      "position": "-1.0",
+      "pnl_pct": 0,
+      "entry_date": null,
+      "entry_price": null
+    },
+    {
+      "date": "20240715",
+      "action": "COVER",
+      "price": 17.3,
+      "position": 0,
+      "pnl_pct": "4.3141594",
+      "entry_date": "20240712",
+      "entry_price": 18.08
+    },
+    {
+      "date": "20240715",
+      "action": "BUY",
+      "price": 17.3,
+      "position": "1.0",
+      "pnl_pct": 0,
+      "entry_date": null,
+      "entry_price": null
+    },
+    {
+      "date": "20240723",
+      "action": "SELL",
+      "price": 18.57,
+      "position": 0,
+      "pnl_pct": "7.3410406",
+      "entry_date": "20240715",
+      "entry_price": 17.3
+    },
+    {
+      "date": "20240723",
+      "action": "SHORT",
+      "price": 18.57,
+      "position": "-1.0",
+      "pnl_pct": 0,
+      "entry_date": null,
+      "entry_price": null
+    },
+    {
+      "date": "20240724",
+      "action": "COVER",
+      "price": 18.99,
+      "position": 0,
+      "pnl_pct": "-2.2617123",
+      "entry_date": "20240723",
+      "entry_price": 18.57
+    },
+    {
+      "date": "20240724",
+      "action": "BUY",
+      "price": 18.99,
+      "position": "1.0",
+      "pnl_pct": 0,
+      "entry_date": null,
+      "entry_price": null
+    },
+    {
+      "date": "20240725",
+      "action": "SELL",
+      "price": 18.98,
+      "position": 0,
+      "pnl_pct": "-0.052659295",
+      "entry_date": "20240724",
+      "entry_price": 18.99
+    },
+    {
+      "date": "20240725",
+      "action": "SHORT",
+      "price": 18.98,
+      "position": "-1.0",
+      "pnl_pct": 0,
+      "entry_date": null,
+      "entry_price": null
+    },
+    {
+      "date": "20240726",
+      "action": "COVER",
+      "price": 19.63,
+      "position": 0,
+      "pnl_pct": "-3.4246576",
+      "entry_date": "20240725",
+      "entry_price": 18.98
+    },
+    {
+      "date": "20240726",
+      "action": "BUY",
+      "price": 19.63,
+      "position": "1.0",
+      "pnl_pct": 0,
+      "entry_date": null,
+      "entry_price": null
+    },
+    {
+      "date": "20240802",
+      "action": "SELL",
+      "price": 19.27,
+      "position": 0,
+      "pnl_pct": "-1.8339276",
+      "entry_date": "20240726",
+      "entry_price": 19.63
+    },
+    {
+      "date": "20240802",
+      "action": "SHORT",
+      "price": 19.27,
+      "position": "-1.0",
+      "pnl_pct": 0,
+      "entry_date": null,
+      "entry_price": null
+    },
+    {
+      "date": "20240806",
+      "action": "COVER",
+      "price": 19.28,
+      "position": 0,
+      "pnl_pct": "-0.05189414",
+      "entry_date": "20240802",
+      "entry_price": 19.27
+    },
+    {
+      "date": "20240806",
+      "action": "BUY",
+      "price": 19.28,
+      "position": "1.0",
+      "pnl_pct": 0,
+      "entry_date": null,
+      "entry_price": null
+    },
+    {
+      "date": "20240807",
+      "action": "SELL",
+      "price": 19.59,
+      "position": 0,
+      "pnl_pct": "1.6078839",
+      "entry_date": "20240806",
+      "entry_price": 19.28
+    },
+    {
+      "date": "20240807",
+      "action": "SHORT",
+      "price": 19.59,
+      "position": "-1.0",
+      "pnl_pct": 0,
+      "entry_date": null,
+      "entry_price": null
+    },
+    {
+      "date": "20240808",
+      "action": "COVER",
+      "price": 19.09,
+      "position": 0,
+      "pnl_pct": "2.5523226",
+      "entry_date": "20240807",
+      "entry_price": 19.59
+    },
+    {
+      "date": "20240808",
+      "action": "BUY",
+      "price": 19.09,
+      "position": "1.0",
+      "pnl_pct": 0,
+      "entry_date": null,
+      "entry_price": null
+    },
+    {
+      "date": "20240809",
+      "action": "SELL",
+      "price": 18.56,
+      "position": 0,
+      "pnl_pct": "-2.7763226",
+      "entry_date": "20240808",
+      "entry_price": 19.09
+    },
+    {
+      "date": "20240809",
+      "action": "SHORT",
+      "price": 18.56,
+      "position": "-1.0",
+      "pnl_pct": 0,
+      "entry_date": null,
+      "entry_price": null
+    },
+    {
+      "date": "20240816",
+      "action": "COVER",
+      "price": 17.8,
+      "position": 0,
+      "pnl_pct": "4.0948277",
+      "entry_date": "20240809",
+      "entry_price": 18.56
+    },
+    {
+      "date": "20240816",
+      "action": "BUY",
+      "price": 17.8,
+      "position": "1.0",
+      "pnl_pct": 0,
+      "entry_date": null,
+      "entry_price": null
+    },
+    {
+      "date": "20240904",
+      "action": "SELL",
+      "price": 16.93,
+      "position": 0,
+      "pnl_pct": "-4.8876405",
+      "entry_date": "20240816",
+      "entry_price": 17.8
+    },
+    {
+      "date": "20240904",
+      "action": "SHORT",
+      "price": 16.93,
+      "position": "-1.0",
+      "pnl_pct": 0,
+      "entry_date": null,
+      "entry_price": null
+    },
+    {
+      "date": "20240905",
+      "action": "COVER",
+      "price": 17.17,
+      "position": 0,
+      "pnl_pct": "-1.4176018",
+      "entry_date": "20240904",
+      "entry_price": 16.93
+    },
+    {
+      "date": "20240905",
+      "action": "BUY",
+      "price": 17.17,
+      "position": "1.0",
+      "pnl_pct": 0,
+      "entry_date": null,
+      "entry_price": null
+    },
+    {
+      "date": "20240909",
+      "action": "SELL",
+      "price": 16.63,
+      "position": 0,
+      "pnl_pct": "-3.1450205",
+      "entry_date": "20240905",
+      "entry_price": 17.17
+    },
+    {
+      "date": "20240909",
+      "action": "SHORT",
+      "price": 16.63,
+      "position": "-1.0",
+      "pnl_pct": 0,
+      "entry_date": null,
+      "entry_price": null
+    },
+    {
+      "date": "20240910",
+      "action": "COVER",
+      "price": 16.66,
+      "position": 0,
+      "pnl_pct": "-0.18039687",
+      "entry_date": "20240909",
+      "entry_price": 16.63
+    },
+    {
+      "date": "20240910",
+      "action": "BUY",
+      "price": 16.66,
+      "position": "1.0",
+      "pnl_pct": 0,
+      "entry_date": null,
+      "entry_price": null
+    },
+    {
+      "date": "20240911",
+      "action": "SELL",
+      "price": 16.69,
+      "position": 0,
+      "pnl_pct": "0.18007202",
+      "entry_date": "20240910",
+      "entry_price": 16.66
+    },
+    {
+      "date": "20240911",
+      "action": "SHORT",
+      "price": 16.69,
+      "position": "-1.0",
+      "pnl_pct": 0,
+      "entry_date": null,
+      "entry_price": null
+    },
+    {
+      "date": "20240918",
+      "action": "COVER",
+      "price": 16.03,
+      "position": 0,
+      "pnl_pct": "3.9544637",
+      "entry_date": "20240911",
+      "entry_price": 16.69
+    },
+    {
+      "date": "20240918",
+      "action": "BUY",
+      "price": 16.03,
+      "position": "1.0",
+      "pnl_pct": 0,
+      "entry_date": null,
+      "entry_price": null
+    },
+    {
+      "date": "20241119",
+      "action": "SELL",
+      "price": 20.77,
+      "position": 0,
+      "pnl_pct": "29.569557",
+      "entry_date": "20240918",
+      "entry_price": 16.03
+    },
+    {
+      "date": "20241119",
+      "action": "SHORT",
+      "price": 20.77,
+      "position": "-1.0",
+      "pnl_pct": 0,
+      "entry_date": null,
+      "entry_price": null
+    },
+    {
+      "date": "20241127",
+      "action": "COVER",
+      "price": 20.45,
+      "position": 0,
+      "pnl_pct": "1.5406836",
+      "entry_date": "20241119",
+      "entry_price": 20.77
+    },
+    {
+      "date": "20241127",
+      "action": "BUY",
+      "price": 20.45,
+      "position": "1.0",
+      "pnl_pct": 0,
+      "entry_date": null,
+      "entry_price": null
+    },
+    {
+      "date": "20241128",
+      "action": "SELL",
+      "price": 20.19,
+      "position": 0,
+      "pnl_pct": "-1.2713937",
+      "entry_date": "20241127",
+      "entry_price": 20.45
+    },
+    {
+      "date": "20241128",
+      "action": "SHORT",
+      "price": 20.19,
+      "position": "-1.0",
+      "pnl_pct": 0,
+      "entry_date": null,
+      "entry_price": null
+    },
+    {
+      "date": "20241205",
+      "action": "COVER",
+      "price": 20.24,
+      "position": 0,
+      "pnl_pct": "-0.24764736",
+      "entry_date": "20241128",
+      "entry_price": 20.19
+    },
+    {
+      "date": "20241205",
+      "action": "BUY",
+      "price": 20.24,
+      "position": "1.0",
+      "pnl_pct": 0,
+      "entry_date": null,
+      "entry_price": null
+    },
+    {
+      "date": "20241209",
+      "action": "SELL",
+      "price": 20.63,
+      "position": 0,
+      "pnl_pct": "1.9268775",
+      "entry_date": "20241205",
+      "entry_price": 20.24
+    },
+    {
+      "date": "20241209",
+      "action": "SHORT",
+      "price": 20.63,
+      "position": "-1.0",
+      "pnl_pct": 0,
+      "entry_date": null,
+      "entry_price": null
+    },
+    {
+      "date": "20241210",
+      "action": "COVER",
+      "price": 20.69,
+      "position": 0,
+      "pnl_pct": "-0.29083857",
+      "entry_date": "20241209",
+      "entry_price": 20.63
+    },
+    {
+      "date": "20241210",
+      "action": "BUY",
+      "price": 20.69,
+      "position": "1.0",
+      "pnl_pct": 0,
+      "entry_date": null,
+      "entry_price": null
+    },
+    {
+      "date": "20241216",
+      "action": "SELL",
+      "price": 19.81,
+      "position": 0,
+      "pnl_pct": "-4.2532625",
+      "entry_date": "20241210",
+      "entry_price": 20.69
+    },
+    {
+      "date": "20241216",
+      "action": "SHORT",
+      "price": 19.81,
+      "position": "-1.0",
+      "pnl_pct": 0,
+      "entry_date": null,
+      "entry_price": null
+    },
+    {
+      "date": "20241219",
+      "action": "COVER",
+      "price": 19.73,
+      "position": 0,
+      "pnl_pct": "0.40383646",
+      "entry_date": "20241216",
+      "entry_price": 19.81
+    },
+    {
+      "date": "20241219",
+      "action": "BUY",
+      "price": 19.73,
+      "position": "1.0",
+      "pnl_pct": 0,
+      "entry_date": null,
+      "entry_price": null
+    }
+  ],
+  "generated_at": "2026-01-18T23:01:03.162461"
+}
