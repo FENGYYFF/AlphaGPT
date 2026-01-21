@@ -21,8 +21,10 @@ class QuantConfig:
     
     # 时间范围
     TRAIN_START_DATE: str = '20150101'
-    TRAIN_END_DATE: str = '20240101'
-    TEST_END_DATE: str = '20250101'
+    # TRAIN_END_DATE 已被逻辑弃用，主要由 split_idx 控制
+    # TEST_END_DATE 动态获取当天
+    from datetime import datetime
+    TEST_END_DATE: str = datetime.now().strftime('%Y%m%d')
     
     # MongoDB 配置
     MONGO_URI: str = os.getenv('MONGO_URI', 'mongodb://localhost:27017')

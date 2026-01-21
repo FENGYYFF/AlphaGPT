@@ -56,3 +56,5 @@ htmlcov/
 # OS
 .DS_Store
 Thumbs.db
+reports/
+.cache/

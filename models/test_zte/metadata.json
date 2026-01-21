@@ -1,0 +1,38 @@
+{
+    "ticker": "000063",
+    "factors": [
+        {
+            "formula": "MUL(COV10(TS_MAX10(ABS(TS_MIN5(LOW))),CLOSE),HIGH)",
+            "tokens": [
+                9,
+                26,
+                30,
+                33,
+                31,
+                2,
+                3,
+                1
+            ],
+            "sortino": 1.7160128355026245
+        },
+        {
+            "formula": "CORR10(TS_MAX10(ADD(CORR5(HIGH,HIGH),LOW)),HIGH)",
+            "tokens": [
+                23,
+                30,
+                7,
+                22,
+                1,
+                1,
+                2,
+                1
+            ],
+            "sortino": 1.1497337818145752
+        }
+    ],
+    "weights": [
+        0.8597462177276611,
+        0.14025376737117767
+    ],
+    "use_lgbm": true
+}

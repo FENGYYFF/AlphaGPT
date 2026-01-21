@@ -54,8 +54,24 @@ class Backtest:
             return torch.tensor(-2.0, device=factor.device), 0.0
         
         # 信号 -> 仓位
+        # Fill NaNs with 0 to safely handle rolling window padding
+        f = torch.nan_to_num(f, nan=0.0)
+        
         sig = torch.tanh(f)
-        pos = torch.sign(sig)
+        # A股规则: 只做多 (0/1)，禁止做空
+        raw_pos = (sig > 0).float()
+        
+        # T+1 规则: 买入后次日才能卖出
+        # 实现方式: 卖出信号延迟一天生效
+        prev_pos = torch.roll(raw_pos, 1)
+        prev_pos[0] = 0.0
+        # 如果昨天持仓今天想卖，需要等到明天
+        # 简化处理: 持仓状态保持至少一天
+        pos = torch.where(
+            (prev_pos > 0) & (raw_pos == 0),  # 昨天持仓今天想卖
+            prev_pos,  # 保持持仓（T+1 延迟）
+            raw_pos
+        )
         
         # 换手率
         turnover = torch.abs(pos - torch.roll(pos, 1))
@@ -121,9 +137,19 @@ class Backtest:
         if len(f_test) < 10:
             return {'error': '测试集数据不足'}
         
-        # 信号 -> 仓位
+        # 信号 -> 仓位 (A股规则: 只做多)
+        f_test = torch.nan_to_num(f_test, nan=0.0)
         sig = torch.tanh(f_test)
-        pos = torch.sign(sig)
+        raw_pos = (sig > 0).float()
+        
+        # T+1 规则
+        prev_pos = torch.roll(raw_pos, 1)
+        prev_pos[0] = 0.0
+        pos = torch.where(
+            (prev_pos > 0) & (raw_pos == 0),
+            prev_pos,
+            raw_pos
+        )
         
         # 换手率
         turnover = torch.abs(pos - torch.roll(pos, 1))

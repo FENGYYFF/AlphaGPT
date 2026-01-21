@@ -1,15 +1,15 @@
 {
   "tokens": [
-    5,
-    10,
-    7,
-    10,
-    11,
-    4,
-    4,
-    2
+    9,
+    22,
+    19,
+    36,
+    6,
+    2,
+    6,
+    5
   ],
-  "formula": "ADD(ABS(MUL(ABS(SIGN(TREND)),TREND)),VOL_CHG)",
-  "sortino": 0.7182084321975708,
+  "formula": "MUL(CORR5(DELTA5(MAX(RETURNS,LOW)),RETURNS),VWAP)",
+  "sortino": 1.1985139846801758,
   "ticker": "600765"
 }

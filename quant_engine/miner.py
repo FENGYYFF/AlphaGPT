@@ -131,7 +131,7 @@ class DeepQuantMiner:
             for t in reversed(tokens):
                 if t < NUM_FEATURES:
                     # 特征：压入栈
-                    stack.append(self.feat_tensor[t])
+                    stack.append(self.feat_tensor[:, t])
                 else:
                     # 算子：弹出操作数，计算，压回结果
                     arity = OP_ARITY_MAP[t]
@@ -141,7 +141,9 @@ class DeepQuantMiner:
                     args = [stack.pop() for _ in range(arity)]
                     func = OP_FUNC_MAP[t]
                     
-                    if arity == 2:
+                    if arity == 3:
+                        res = func(args[0], args[1], args[2])
+                    elif arity == 2:
                         res = func(args[0], args[1])
                     else:
                         res = func(args[0])

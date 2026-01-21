@@ -1,0 +1,23 @@
+{
+    "ticker": "603069",
+    "factors": [
+        {
+            "formula": "ADD(RETURNS,ADD(DELAY1(MIN(RETURNS,RETURNS)),RETURNS))",
+            "tokens": [
+                7,
+                6,
+                7,
+                20,
+                37,
+                6,
+                6,
+                6
+            ],
+            "sortino": 1.8044167757034302
+        }
+    ],
+    "weights": [
+        1.0
+    ],
+    "use_lgbm": true
+}

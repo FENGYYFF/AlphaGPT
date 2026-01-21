@@ -82,8 +82,8 @@ def MIN(x: torch.Tensor, y: torch.Tensor) -> torch.Tensor:
 def CORR(x: torch.Tensor, y: torch.Tensor, window: int = 10) -> torch.Tensor:
     if len(x) < window: return torch.full_like(x, float('nan'))
     
-    x_rolled = x.unfold(0, window, 1)
-    y_rolled = y.unfold(0, window, 1)
+    x_rolled = torch.nan_to_num(x.unfold(0, window, 1))
+    y_rolled = torch.nan_to_num(y.unfold(0, window, 1))
     
     # Calculate correlation manually on last dim
     x_mean = x_rolled.mean(dim=1, keepdim=True)
@@ -97,7 +97,11 @@ def CORR(x: torch.Tensor, y: torch.Tensor, window: int = 10) -> torch.Tensor:
     x_std = torch.sqrt((vx ** 2).sum(dim=1))
     y_std = torch.sqrt((vy ** 2).sum(dim=1))
     
-    corr = cost / (x_std * y_std + 1e-6)
+    # Check for zero std
+    denom = x_std * y_std
+    denom = torch.where(denom < 1e-6, torch.ones_like(denom) * 1e-6, denom)
+
+    corr = cost / denom
     
     pad = torch.full((window - 1,), float('nan'), device=x.device)
     return torch.cat([pad, corr])
@@ -105,8 +109,9 @@ def CORR(x: torch.Tensor, y: torch.Tensor, window: int = 10) -> torch.Tensor:
 def COV(x: torch.Tensor, y: torch.Tensor, window: int = 10) -> torch.Tensor:
     if len(x) < window: return torch.full_like(x, float('nan'))
     
-    x_rolled = x.unfold(0, window, 1)
-    y_rolled = y.unfold(0, window, 1)
+    # Handle NaNs in input
+    x_rolled = torch.nan_to_num(x.unfold(0, window, 1))
+    y_rolled = torch.nan_to_num(y.unfold(0, window, 1))
     
     x_mean = x_rolled.mean(dim=1, keepdim=True)
     y_mean = y_rolled.mean(dim=1, keepdim=True)

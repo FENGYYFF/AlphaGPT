@@ -121,10 +121,31 @@ class ReportGenerator:
         ret = target_ret[test_start:]
         prices = prices_df.iloc[test_start:].copy()
         prices = prices.reset_index(drop=True)
+
+        if len(f) == 0:
+            logger.warning("测试集因子为空，跳过报告生成")
+            empty_stats = {
+                'total_return': 0.0, 'max_drawdown': 0.0, 'win_rate': 0.0,
+                'total_trades': 0, 'win_trades': 0, 'avg_pnl': 0.0,
+                'volatility': 0.0, 'sharpe': 0.0
+            }
+            return [], np.array([1.0]), empty_stats
+
+        # 确保数据长度一致
+        min_len = min(len(f), len(ret), len(prices))
+        f = f[:min_len]
+        ret = ret[:min_len]
+        prices = prices[:min_len]
         
-        # 信号 -> 仓位
+        # 信号 -> 仓位 (A股规则: 只做多 0/1)
         signal = np.tanh(f)
-        position = np.sign(signal)
+        raw_pos = (signal > 0).astype(float)
+        
+        # T+1 规则: 持仓后次日才能卖出
+        position = raw_pos.copy()
+        for i in range(1, len(position)):
+            if raw_pos[i-1] > 0 and raw_pos[i] == 0:
+                position[i] = raw_pos[i-1]  # T+1 延迟卖出
         
         # 计算换手
         turnover = np.abs(np.diff(position, prepend=0))
@@ -150,11 +171,11 @@ class ReportGenerator:
                 price = float(prices.iloc[i]['close'])
                 
                 if current_pos != 0:
-                    # 平仓
-                    pnl_pct = (price - entry_price) / entry_price * current_pos * 100
+                    # 平仓 (A股只有卖出，无 COVER)
+                    pnl_pct = (price - entry_price) / entry_price * 100
                     trades.append({
                         'date': date,
-                        'action': 'SELL' if current_pos > 0 else 'COVER',
+                        'action': 'SELL',
                         'price': price,
                         'position': 0,
                         'pnl_pct': pnl_pct,
@@ -163,12 +184,12 @@ class ReportGenerator:
                     })
                 
                 if new_pos != 0:
-                    # 开仓
+                    # 开仓 (A股只有买入，无 SHORT)
                     trades.append({
                         'date': date,
-                        'action': 'BUY' if new_pos > 0 else 'SHORT',
+                        'action': 'BUY',
                         'price': price,
-                        'position': new_pos,
+                        'position': 1,
                         'pnl_pct': 0,
                         'entry_date': None,
                         'entry_price': None
@@ -182,7 +203,7 @@ class ReportGenerator:
         total_ret = (equity[-1] - 1) * 100
         max_dd = np.max(1 - equity / np.maximum.accumulate(equity)) * 100
         win_trades = sum(1 for t in trades if t['pnl_pct'] > 0)
-        total_trades = sum(1 for t in trades if t['action'] in ['SELL', 'COVER'])
+        total_trades = sum(1 for t in trades if t['action'] == 'SELL')
         
         stats = {
             'total_return': total_ret,

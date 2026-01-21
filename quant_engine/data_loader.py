@@ -81,6 +81,27 @@ class DataLoader:
                 
         self.df = None
         self.dates = None
+        self.stock_name = None  # 股票名称
+        
+    def get_stock_name(self) -> str:
+        """获取股票名称"""
+        if self.stock_name:
+            return self.stock_name
+        
+        try:
+            # 使用 akshare 获取股票信息
+            stock_info = ak.stock_individual_info_em(symbol=self.ticker.split('.')[0])
+            if stock_info is not None and not stock_info.empty:
+                name_row = stock_info[stock_info['item'] == '股票简称']
+                if not name_row.empty:
+                    self.stock_name = name_row['value'].values[0]
+                    return self.stock_name
+        except Exception as e:
+            logger.debug(f"获取股票名称失败: {e}")
+        
+        # 返回代码作为备选
+        self.stock_name = self.ticker.split('.')[0]
+        return self.stock_name
         
     def load(
         self,
